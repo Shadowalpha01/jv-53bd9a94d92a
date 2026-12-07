@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip()
 FORCE = os.environ.get("FORCE_POST", "") == "1"
+ONLY = os.environ.get("ONLY_JOB", "").strip().lower()
 if not TOKEN:
     print("TG_BOT_TOKEN is not set"); sys.exit(1)
 
@@ -89,6 +90,7 @@ def build(job, n):
 hour_no = int(now.timestamp() // 3600)
 fails = 0
 for job in cfg["jobs"]:
+    if ONLY and job["name"].lower() != ONLY: continue
     every = job.get("every_hours", 1)
     if not FORCE and (hour_no - job.get("offset", 0)) % every != 0:
         continue

@@ -92,7 +92,7 @@
       "chat_id": -1002521142095,
       "thread_id": 344,
       "title": "AI NEWS",
-      "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Claude+OR+OpenAI&points=80",
+      "url": "https://news.google.com/rss/search?q=artificial+intelligence+OR+OpenAI+OR+Anthropic+when:1d&hl=en-US&gl=US&ceid=US:en",
       "hours": 6,
       "max": 3,
       "every_hours": 6,
