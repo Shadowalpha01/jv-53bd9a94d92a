@@ -94,7 +94,9 @@ for u in ups:
     last = u["update_id"]
     m = u.get("message")
     if not m or "text" not in m: continue
-    if (m.get("from") or {}).get("is_bot"): continue
+    fr = m.get("from") or {}
+    anon_admin = fr.get("username") == "GroupAnonymousBot" or (m.get("sender_chat") or {}).get("id") == m["chat"]["id"]
+    if fr.get("is_bot") and not anon_admin: continue
     if m["chat"].get("type") not in ("supergroup", "group"): continue
     if now.timestamp() - m["date"] > MAX_AGE * 60: continue
     try:
