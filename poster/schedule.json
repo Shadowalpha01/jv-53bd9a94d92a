@@ -1,9 +1,72 @@
 {
   "timezone_offset_hours": 8,
-  "quiet_hours_local": [23, 5],
+  "quiet_hours_local": [
+    23,
+    5
+  ],
   "jobs": [
-    {"name": "Shadow Council quotes", "chat_id": -1002677715912, "thread_id": 26, "file": "data/shadow_council_quotes.json", "title": "SHADOW COUNCIL", "every_hours": 1, "offset": 0},
-    {"name": "Health tips", "chat_id": -1002976355558, "thread_id": 310, "file": "data/health_tips.json", "title": "HEALTH TIP", "every_hours": 2, "offset": 0},
-    {"name": "Health quotes", "chat_id": -1002976355558, "thread_id": 632, "file": "data/health_quotes.json", "title": "QUOTE", "every_hours": 2, "offset": 1}
+    {
+      "name": "Shadow Council quotes",
+      "chat_id": -1002677715912,
+      "thread_id": 26,
+      "file": "data/shadow_council_quotes.json",
+      "title": "SHADOW COUNCIL",
+      "every_hours": 1,
+      "offset": 0
+    },
+    {
+      "name": "Health tips",
+      "chat_id": -1002976355558,
+      "thread_id": 310,
+      "file": "data/health_tips.json",
+      "title": "HEALTH TIP",
+      "every_hours": 2,
+      "offset": 0
+    },
+    {
+      "name": "Health quotes",
+      "chat_id": -1002976355558,
+      "thread_id": 632,
+      "file": "data/health_quotes.json",
+      "title": "QUOTE",
+      "every_hours": 2,
+      "offset": 1
+    },
+    {
+      "name": "Daily lesson",
+      "chat_id": -1002677715912,
+      "thread_id": 938,
+      "file": "data/daily_lessons.json",
+      "title": "DAILY LESSON",
+      "every_hours": 24,
+      "offset": 0
+    },
+    {
+      "name": "Daily check-in",
+      "chat_id": -1002976355558,
+      "thread_id": 647,
+      "file": "data/daily_checkins.json",
+      "title": "DAILY CHECK-IN",
+      "every_hours": 24,
+      "offset": 23
+    },
+    {
+      "name": "Goals prompt",
+      "chat_id": -1002541191747,
+      "thread_id": 506,
+      "file": "data/goals_prompts.json",
+      "title": "GOALS & VISION",
+      "every_hours": 24,
+      "offset": 1
+    },
+    {
+      "name": "Loss guard",
+      "chat_id": -1002527427771,
+      "thread_id": 28475,
+      "file": "data/loss_guard.json",
+      "title": "LOSS GUARD",
+      "every_hours": 24,
+      "offset": 22
+    }
   ]
 }
