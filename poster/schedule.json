@@ -67,6 +67,123 @@
       "title": "LOSS GUARD",
       "every_hours": 24,
       "offset": 22
+    },
+    {
+      "name": "Economic calendar",
+      "type": "calendar",
+      "chat_id": -1002527427771,
+      "thread_id": 28473,
+      "title": "ECONOMIC CALENDAR",
+      "every_hours": 24,
+      "offset": 22
+    },
+    {
+      "name": "Morning brief",
+      "type": "brief",
+      "chat_id": -1002527427771,
+      "thread_id": 28477,
+      "title": "MORNING BRIEF",
+      "every_hours": 24,
+      "offset": 23
+    },
+    {
+      "name": "AI news",
+      "type": "news",
+      "chat_id": -1002521142095,
+      "thread_id": 344,
+      "title": "AI NEWS",
+      "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Claude+OR+OpenAI&points=80",
+      "hours": 6,
+      "max": 3,
+      "every_hours": 6,
+      "offset": 2
+    },
+    {
+      "name": "Prompt library",
+      "chat_id": -1002521142095,
+      "thread_id": 346,
+      "file": "data/prompt_library.json",
+      "title": "PROMPT OF THE DAY",
+      "every_hours": 24,
+      "offset": 3
+    },
+    {
+      "name": "Automation tips",
+      "chat_id": -1003614842170,
+      "thread_id": 962,
+      "file": "data/automation_tips.json",
+      "title": "AUTOMATION TIP",
+      "every_hours": 24,
+      "offset": 4
+    },
+    {
+      "name": "Progress log",
+      "chat_id": -1002976355558,
+      "thread_id": 649,
+      "file": "data/weekly_progress.json",
+      "title": "PROGRESS LOG",
+      "every_hours": 24,
+      "offset": 10,
+      "weekdays": [
+        6
+      ]
+    },
+    {
+      "name": "Pricing check",
+      "chat_id": -1002583716790,
+      "thread_id": 345,
+      "file": "data/weekly_pricing.json",
+      "title": "PRICING",
+      "every_hours": 24,
+      "offset": 2,
+      "weekdays": [
+        0
+      ]
+    },
+    {
+      "name": "Suppliers check",
+      "chat_id": -1002583716790,
+      "thread_id": 343,
+      "file": "data/weekly_suppliers.json",
+      "title": "SUPPLIERS & COSTS",
+      "every_hours": 24,
+      "offset": 3,
+      "weekdays": [
+        0
+      ]
+    },
+    {
+      "name": "Storage index",
+      "chat_id": -1006073294359,
+      "thread_id": 15,
+      "file": "data/weekly_index.json",
+      "title": "INDEX",
+      "every_hours": 24,
+      "offset": 10,
+      "weekdays": [
+        6
+      ]
+    },
+    {
+      "name": "Sources check",
+      "chat_id": -1003060637466,
+      "thread_id": 138,
+      "file": "data/weekly_sources.json",
+      "title": "SOURCES",
+      "every_hours": 24,
+      "offset": 10,
+      "weekdays": [
+        6
+      ]
+    },
+    {
+      "name": "Daily status",
+      "type": "status",
+      "chat_id": -1002670918617,
+      "thread_id": 185,
+      "title": "DAILY STATUS",
+      "every_hours": 24,
+      "offset": 0
     }
   ]
 }

@@ -1,0 +1,22 @@
+[
+ "Summarize this text in 5 bullet points, then list 3 questions I should ask next.",
+ "Act as a strict editor. Rewrite my text shorter, clearer and with no filler. Show only the final version.",
+ "Explain [topic] like I am 12, then like I am an expert. Highlight what changes between the two.",
+ "Give me a 7-day plan to learn [skill] with 30 minutes a day and one small project at the end.",
+ "Review my plan and list the 5 biggest risks and how to reduce each.",
+ "Turn these notes into a checklist I can follow step by step.",
+ "Ask me 10 questions one at a time to clarify my goal before you give advice.",
+ "Compare [A] and [B] in a table: cost, effort, risks, best use.",
+ "Find the weak points in my argument and argue the opposite side fairly.",
+ "Write a short, friendly message that says no politely and offers an alternative.",
+ "Debug this code. First explain what is wrong in plain words, then show the fix.",
+ "Create 10 content ideas for [topic] with a hook for each.",
+ "Give me a simple daily routine for [goal] that fits a busy day.",
+ "Rewrite this email in 3 tones: formal, friendly, short. Keep the facts the same.",
+ "List the assumptions in my idea and how to test each one cheaply.",
+ "Explain this error message and give me 3 things to try, from easiest to hardest.",
+ "Make a weekly review template for me with wins, lessons and next steps.",
+ "Teach me [topic] with 5 examples, then quiz me with 5 questions.",
+ "Draft a one-page brief for [project]: goal, scope, steps, risks.",
+ "Ask me what is blocking me, then break the problem into the smallest next step."
+]

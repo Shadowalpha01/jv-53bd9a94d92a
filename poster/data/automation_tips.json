@@ -1,0 +1,17 @@
+[
+ "Apps Script tip: use SpreadsheetApp.getActive().getRange().getValues() once, work on the array, then write back with setValues(). It is much faster than cell by cell.",
+ "Apps Script tip: add a time-driven trigger so your script runs every morning without you opening the sheet.",
+ "Apps Script tip: wrap risky code in try/catch and log errors to a Log sheet so you can see what failed.",
+ "Apps Script tip: use PropertiesService for settings and keys instead of hard-coding them in the script.",
+ "Apps Script tip: LockService.getScriptLock() stops two runs from editing the same data at once.",
+ "Apps Script tip: CacheService can store results for up to 6 hours and saves repeated slow calls.",
+ "Apps Script tip: use onEdit(e) with e.range to react only to the column you care about.",
+ "Apps Script tip: UrlFetchApp.fetch with muteHttpExceptions lets you read error responses instead of crashing.",
+ "Apps Script tip: keep one function per job and a small main() that calls them. It is easier to test.",
+ "Apps Script tip: use Utilities.formatDate with your timezone so dates match what you see in the sheet.",
+ "Automation idea: send yourself a daily summary email of new rows added to a sheet.",
+ "Automation idea: auto-copy new form responses into a clean tracking tab with formulas.",
+ "Automation idea: color rows by status with conditional formatting, no script needed.",
+ "Automation idea: log every important action with a timestamp so you can audit later.",
+ "Automation idea: back up your key sheets to a dated copy once a week."
+]
