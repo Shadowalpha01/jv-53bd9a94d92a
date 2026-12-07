@@ -1,0 +1,26 @@
+name: Telegram hourly poster
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Post everything now (ignores hours and quiet time)"
+        default: "0"
+permissions:
+  contents: read
+concurrency:
+  group: telegram-poster
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post
+        working-directory: poster
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          FORCE_POST: ${{ github.event.inputs.force }}
+        run: python3 post.py
